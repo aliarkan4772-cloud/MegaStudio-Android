@@ -1,0 +1,8 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.gradle/
+build/
+app/build/
+.idea/
